@@ -1,6 +1,8 @@
 # Recyclable-AI-image-recognition.
 AI image recognition with YOLO, recognizing from recyclable objets to non recyclable objects.
 
+![train_batch2](https://github.com/user-attachments/assets/155c4fe5-dd44-4be7-99be-975a93e6117a width="400" height="400")
+
 Metrics of the trained model:
 
 <img width="2250" height="1500" alt="BoxR_curve" src="https://github.com/user-attachments/assets/cfd64954-8816-46c4-a4c1-2900049258f0" />
