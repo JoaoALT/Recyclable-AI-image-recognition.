@@ -5,16 +5,16 @@ AI image recognition with YOLO, recognizing from recyclable objets to non recycl
 
 Metrics of the trained model:
 
-<img width="700" height="700" alt="BoxR_curve" src="https://github.com/user-attachments/assets/cfd64954-8816-46c4-a4c1-2900049258f0" />
+<img width="400" height="400" alt="BoxR_curve" src="https://github.com/user-attachments/assets/cfd64954-8816-46c4-a4c1-2900049258f0" />
 
-<img width="700" height="700" alt="BoxP_curve" src="https://github.com/user-attachments/assets/86368e42-34f7-4cb3-9ab1-dc6edc721d34" />
+<img width="400" height="400" alt="BoxP_curve" src="https://github.com/user-attachments/assets/86368e42-34f7-4cb3-9ab1-dc6edc721d34" />
 
-<img width="700" height="700" alt="BoxPR_curve" src="https://github.com/user-attachments/assets/01bc8e18-8706-4740-9a47-e3706b9b67cb" />
+<img width="400" height="400" alt="BoxPR_curve" src="https://github.com/user-attachments/assets/01bc8e18-8706-4740-9a47-e3706b9b67cb" />
 
-<img width="700" height="700" alt="BoxF1_curve" src="https://github.com/user-attachments/assets/fa82236f-ca73-4974-82c5-45bdf6628e7a" />
+<img width="400" height="400" alt="BoxF1_curve" src="https://github.com/user-attachments/assets/fa82236f-ca73-4974-82c5-45bdf6628e7a" />
 
 Confusion matrix:
 
-<img width="700" height="700" alt="confusion_matrix" src="https://github.com/user-attachments/assets/c6bd31cc-fa5b-4cc1-9311-bc02da5f4377" />
+<img width="400" height="400" alt="confusion_matrix" src="https://github.com/user-attachments/assets/c6bd31cc-fa5b-4cc1-9311-bc02da5f4377" />
 
 
